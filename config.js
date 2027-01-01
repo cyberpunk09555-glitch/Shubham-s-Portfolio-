@@ -3,7 +3,7 @@ export const C={
  name:'Shubham', email:'babushubham3233@gmail.com',
  instagram:'mr._.shubham__', instagramUrl:'https://www.instagram.com/mr._.shubham__/',
  whatsapp:'', linkedin:'', github:'',   // whatsapp: digits with country code
-available:true, profileImage:'/portrait.webp',
+available:true, profileImage:'./portrait.webp',
  art:[1,2,3,4,5,6].map(n=>({title:'Sketch '+n,image:'',description:'Placeholder. Add your sketch and its story.'})),
  services:[
   ['Monitor','Website Design','Responsive sites designed around your goals.'],['Code','Frontend Development','Fast, accessible interfaces in React.'],
