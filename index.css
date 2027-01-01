@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html{scroll-behavior:smooth}body{background:#090909;color:#E8D4B8;font-family:Manrope,sans-serif;overflow-x:hidden}
+h1,h2,h3,.d{font-family:Anton,Impact,sans-serif;letter-spacing:.01em;text-transform:uppercase}
+.sec{max-width:72rem;margin:auto;padding:4.5rem 1.25rem;border-top:1px solid #c9a36a40}
+.h{font-size:clamp(2.2rem,8vw,4.5rem);color:#C9A36A;margin-bottom:2rem;line-height:1.05}
+.btn{display:inline-flex;gap:.5rem;align-items:center;justify-content:center;min-height:48px;padding:0 1.25rem;border:1px solid #C9A36A;font-weight:800;font-size:.85rem;transition:.25s}
+.btn:hover{box-shadow:0 0 28px #c9a36a66}.gold{background:#C9A36A;color:#090909}
+.card{border:1px solid #c9a36a40;padding:1.25rem}
+input,select,textarea{width:100%;background:transparent;border:1px solid #c9a36a66;padding:.8rem;color:inherit}option{background:#090909}
+:focus-visible{outline:2px solid #C9A36A;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
